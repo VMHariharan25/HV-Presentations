@@ -1,0 +1,498 @@
+% CyberSecurity Awareness Program - 35-slide Beamer presentation
+% Compile with: pdflatex -shell-escape CyberSecurity_Awareness_Presentation.tex
+\documentclass{beamer}
+\usetheme{CambridgeUS}
+\usecolortheme{beaver}
+% \setbeamertemplate{navigation symbols}{}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{multicol}
+\usepackage{graphicx}
+
+% Add your logo here
+\logo{\includegraphics[height=0.75cm]{logo.png}\includegraphics[height=0.75cm]{Flag_of_India.png}}  % adjust size as needed
+\title[CyberSecurity Awareness]{CyberSecurity Awareness Program}
+\subtitle{Practical Guidance, Policy and Legal Considerations}
+\author{Presented by: Hariharan Velmurugan}
+\date{\today}
+\institute{\textit{Cybersecurity Awareness and Compliance}}
+
+\begin{document}
+	
+	\begin{frame}
+		\titlepage
+	\end{frame}
+	\section{Cyber Security Awareness}
+	\subsection{Agenda}
+	% Slide 2: Agenda
+	\begin{frame}{Agenda}
+		\begin{itemize}
+			\item Why cybersecurity awareness matters
+			\item Common threats and examples
+			\item Safe practices for individuals and teams
+			\item Policies, incident response and reporting
+			\item Legal \& regulatory considerations
+			\item Resources and next steps
+		\end{itemize}
+	\end{frame}
+
+	
+	% Slide 3: Objectives
+	\begin{frame}{Training Objectives}
+		\begin{itemize}
+			\item Understand threat landscape
+			\item Learn practical protection steps
+			\item Know how to report incidents
+			\item Align behaviour with laws and policies
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 4: Why Cybersecurity Matters
+	\begin{frame}{Why Cybersecurity Matters}
+		\begin{itemize}
+			\item Data confidentiality, integrity and availability
+			\item Financial and reputational risk
+			\item Legal and regulatory obligations
+			\item Growing sophistication of attackers
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 5: Who is at Risk?
+	\begin{frame}{Who is at Risk?}
+		\begin{itemize}
+			\item Individuals (personal accounts, identity theft)
+			\item Employees (phishing, social engineering)
+			\item Organizations of all sizes
+			\item Critical infrastructure and service providers
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 6: Threat Types (Overview)
+	\begin{frame}{Common Threat Types — Expanded}
+		\begin{itemize}
+			\item Phishing and social-engineering — including AI-driven variants (deepfakes, voice spoofing)  
+			\item Malware (trojans, ransomware, spyware) — including attacks on cloud and mobile devices  
+			\item Credential theft \& account takeover — via reused passwords, SIM-swap, brute force  
+			\item Insider threats — accidental \& malicious; privilege misuse  
+			\item Data leakage, misconfiguration \& cloud vulnerabilities — unsecured buckets, APIs, weak access controls  
+			\item Supply-chain attacks \& third-party risks — software libraries, vendor access  
+			\item Nation-state \& advanced persistent threat (APT) attacks — targeting critical infrastructure  
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 7: Phishing Deep Dive
+	\begin{frame}{Phishing: How it Works}
+		\begin{itemize}
+			\item Email/SMS/voice deception to harvest credentials
+			\item Impersonation of trusted contacts or services
+			\item Malicious links and attachments
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 8: Phishing - Red Flags
+	\begin{frame}{Phishing — Red Flags}
+		\begin{itemize}
+			\item Unexpected urgency or threats
+			\item Misspelled sender addresses or domains
+			\item Generic greetings and inconsistent branding
+			\item Requests for credentials, OTPs or transfers
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 9: Malware and Ransomware
+	\begin{frame}{Malware \& Ransomware}
+		\begin{itemize}
+			\item Malware delivery via email, downloads, USB
+			\item Ransomware encrypts files and demands payment
+			\item Backup strategies and containment reduce impact
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 10: Passwords and Authentication
+	\begin{frame}{Passwords and Authentication}
+		\begin{itemize}
+			\item Use strong, unique passwords
+			\item Prefer passphrases where possible
+			\item Use multi-factor authentication (MFA) everywhere
+			\item Avoid password reuse across accounts
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 11: MFA Best Practices
+	\begin{frame}{Multi-Factor Authentication (MFA)}
+		\begin{itemize}
+			\item Types: SMS OTP (least preferred), TOTP apps, hardware keys
+			\item Use hardware or app-based authenticators for critical accounts
+			\item Register recovery methods securely
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 12: Safe Browsing \& Email
+	\begin{frame}{Safe Browsing and Email Hygiene}
+		\begin{itemize}
+			\item Hover to inspect links before clicking
+			\item Don’t download attachments from unknown senders
+			\item Keep browser and plugins updated
+			\item Use reputable adblockers and privacy extensions if allowed
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 13: Device Security
+	\begin{frame}{Device Security}
+		\begin{itemize}
+			\item Keep OS and applications patched
+			\item Enable disk encryption on laptops and phones
+			\item Use screen lock and secure boot features
+			\item Avoid installing untrusted apps
+		\end{itemize}
+	\end{frame}
+	
+	
+\begin{frame}{Threats and Corresponding Solutions}
+	\begin{tabular}{>{\bfseries}p{0.2\textwidth} p{0.75\textwidth}}
+		\small 
+		Phishing/AI-spoofing & Train users in recognising spoofed emails/voices; deploy MFA; use email-filtering \& sandbox attachments. \\
+		\hline 
+		Ransomware & Frequent offline/immutable backups; network segmentation; endpoint anti-malware; rapid incident response playbook. \\ 
+		\hline 
+		Credential theft & Use strong, unique passphrases; enforce MFA; use password managers; monitor for compromised credentials. \\
+		\hline 
+		Cloud/API mis-configurations & Continuously audit cloud access \& permissions; secure APIs; use encryption at rest and in transit; adopt Zero Trust. \\
+		\hline 
+		Insider threat/third-party risk & Apply least privilege; monitor anomalous behavior; perform vendor risk assessments; revoke access promptly. \\
+		\hline 
+		APT/Critical infrastructure attacks & Establish threat intelligence sharing; perform red-teaming; protect “crown-jewel” assets; align with national critical infrastructure frameworks. \\
+		\hline 
+	\end{tabular}
+\end{frame}
+	
+	% Slide 14: Network Security
+	\begin{frame}{Network Security}
+		\begin{itemize}
+			\item Prefer trusted networks; avoid public Wi‑Fi for sensitive tasks
+			\item Use VPNs approved by your organization
+			\item Ensure home routers are updated and use strong admin passwords
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 15: Data Handling
+	\begin{frame}{Data Handling and Classification}
+		\begin{itemize}
+			\item Know your organization’s data classification levels
+			\item Store and transmit sensitive data only per policy
+			\item Use approved secure file-sharing tools
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 16: Secure Collaboration
+	\begin{frame}{Secure Collaboration}
+		\begin{itemize}
+			\item Share links with expiration and access controls
+			\item Check recipient lists before sending
+			\item Use organization-managed collaboration platforms
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 17: Mobile Security
+	\begin{frame}{Mobile Security}
+		\begin{itemize}
+			\item Install updates promptly
+			\item Avoid jailbreaking/rooting devices
+			\item Use app store verified apps
+			\item Enable remote wipe and device tracking
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 18: Social Media Safety
+	\begin{frame}{Social Media and Online Presence}
+		\begin{itemize}
+			\item Limit sharing of sensitive personal or work information
+			\item Configure privacy settings
+			\item Be cautious with connection requests from unknown people
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 19: Insider Threats
+	\begin{frame}{Insider Threats}
+		\begin{itemize}
+			\item Recognize accidental vs malicious insiders
+			\item Follow least privilege principles
+			\item Report suspicious activity to security team
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 20: Physical Security
+	\begin{frame}{Physical Security}
+		\begin{itemize}
+			\item Secure devices and removable media
+			\item Do not leave screens unattended
+			\item Visitor policies and ID checks
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 21: Backup and Recovery
+	\begin{frame}{Backup and Recovery}
+		\begin{itemize}
+			\item Regularly back up critical data (3-2-1 rule)
+			\item Test restores periodically
+			\item Maintain offline immutable backups where feasible
+		\end{itemize}
+	\end{frame}
+	
+	
+	% Cybersecurity Tools and Their Usage Slides
+	
+	\begin{frame}{Cybersecurity Tools and Their Usage (1/3)}
+		\small
+		\begin{tabular}{|p{0.25\textwidth}|p{0.25\textwidth}|p{0.40\textwidth}|}
+			\hline
+			\textbf{Category} & \textbf{Tool Name} & \textbf{Primary Usage / Function} \\
+			\hline
+			Network Security & Wireshark & Packet analyzer for monitoring and analyzing network traffic. \\
+			\hline
+			& Nmap & Network mapper for discovering devices and services. \\
+			\hline
+			& Snort & IDS/IPS monitoring network traffic for malicious packets. \\
+			\hline
+			& Zeek (Bro) & Deep network analysis and traffic inspection. \\
+			\hline
+			Vulnerability Assessment & Nessus & Scans systems for known vulnerabilities and misconfigurations. \\
+			\hline
+			& OpenVAS & Open-source vulnerability scanner for network and servers. \\
+			\hline
+			& Qualys & Cloud-based vulnerability and compliance assessment. \\
+			\hline
+		\end{tabular}
+	\end{frame}
+	
+	% Slide 2
+	\begin{frame}{Cybersecurity Tools and Their Usage (2/3)}
+		\small
+		\begin{tabular}{|p{0.25\textwidth}|p{0.25\textwidth}|p{0.40\textwidth}|}
+			\hline
+			\textbf{Category} & \textbf{Tool Name} & \textbf{Primary Usage / Function} \\
+			\hline
+			Penetration Testing & Metasploit Framework & Develops and executes exploit code against systems. \\
+			\hline
+			& Burp Suite & Web application security scanning and testing. \\
+			\hline
+			& Kali Linux & Distribution with built-in penetration testing tools. \\
+			\hline
+			& John the Ripper & Tests password strength through cracking. \\
+			\hline
+			Endpoint Protection & Symantec Endpoint Protection & Antivirus, antispyware, and firewall for endpoints. \\
+			\hline
+			& CrowdStrike Falcon & EDR tool for detecting and mitigating threats. \\
+			\hline
+			& Microsoft Defender & Built-in Windows antivirus and EDR. \\
+			\hline
+		\end{tabular}
+	\end{frame}
+	
+	% Slide 3
+	\begin{frame}{Cybersecurity Tools and Their Usage (3/3)}
+		\small
+		\begin{tabular}{|p{0.25\textwidth}|p{0.25\textwidth}|p{0.40\textwidth}|}
+			\hline
+			\textbf{Category} & \textbf{Tool Name} & \textbf{Primary Usage / Function} \\
+			\hline
+			SIEM & Splunk & Collects and analyzes event data for threat detection. \\
+			\hline
+			& IBM QRadar & Event correlation and centralized monitoring. \\
+			\hline
+			& ELK Stack & Log collection, analysis, and visualization. \\
+			\hline
+			Threat Intelligence & AlienVault OSSIM & Integrates SIEM, IDS, and vulnerability management. \\
+			\hline
+			& Recorded Future & AI-driven real-time threat intelligence. \\
+			\hline
+			& MISP & Platform for sharing threat intelligence and IoCs. \\
+			\hline
+		
+		\end{tabular}
+	\end{frame}
+
+	
+	
+	\begin{frame}{Incident Response and Forensic Tools}
+		\small
+		\begin{tabular}{|p{0.25\textwidth}|p{0.15\textwidth}|p{0.45\textwidth}|}
+			\hline
+			\textbf{Category} & \textbf{Tool Name} & \textbf{Primary Usage / Function} \\
+			\hline
+			{Incident Response \& Forensics} & Volatility & Memory forensics framework for investigating system memory dumps. \\ \hline
+			& Autopsy & Digital forensics platform for analyzing hard drives and smartphones. \\ \hline
+			& TheHive & Incident response platform integrating with MISP and Cortex for case management. \\ 
+			\hline
+			{Encryption \& Privacy} & VeraCrypt & Open-source encryption tool for securing data at rest. \\ \hline
+			& GnuPG (GPG) & Encryption and signing tool for secure communication and file protection. \\ \hline
+			& BitLocker & Windows-based encryption solution for full disk protection. \\
+			\hline
+		\end{tabular}
+	\end{frame}
+	
+	% Slide 22: Incident Response Overview
+	\begin{frame}{Incident Response — What to Do}
+		\begin{itemize}
+			\item Identify and contain the incident
+			\item Preserve evidence (logs, screenshots)
+			\item Notify your security/IT team immediately
+			\item Follow organization incident response playbooks
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 23: Reporting Channels
+	\begin{frame}{Reporting Channels}
+		\begin{itemize}
+			\item Who to contact internally (security team, manager)
+			\item External reporting obligations (law enforcement, regulators)
+			\item Use secure reporting forms where provided
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 24: Handling Data Breaches
+	\begin{frame}{Handling Data Breaches}
+		\begin{itemize}
+			\item Follow legal and contractual breach notification timelines
+			\item Engage legal and communications teams early
+			\item Provide accurate, factual updates to affected users
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 25: Legal \& Regulatory Considerations (high level)
+	\begin{frame}{Legal \& Regulatory Considerations}
+		\begin{itemize}
+			\item Comply with applicable data protection and cybersecurity laws
+			\item Understand contractual security obligations with partners
+			\item Preserve evidence and follow lawful disclosure procedures
+			\item Sector-specific rules (finance, healthcare, telecom) may apply
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 26: Privacy and Consent
+	\begin{frame}{Privacy and Consent}
+		\begin{itemize}
+			\item Collect only necessary personal data
+			\item Inform users and obtain consent where required
+			\item Allow data subject rights to be exercised per policy
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 27: Compliance Best Practices
+	\begin{frame}{Compliance Best Practices}
+		\begin{itemize}
+			\item Maintain up-to-date policies and evidence of compliance
+			\item Train staff regularly and test via exercises
+			\item Keep accurate logs and audit trails
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 28: Secure Development \& Third Parties
+	\begin{frame}{Secure Development and Third-Party Risk}
+		\begin{itemize}
+			\item Use secure SDLC practices
+			\item Vet third parties for security posture
+			\item Include security requirements in contracts
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 29: Practical Checklist (for employees)
+	\begin{frame}{Practical Checklist}
+		\begin{enumerate}
+			\item Enable MFA on all accounts
+			\item Use a password manager
+			\item Keep systems patched
+			\item Report phishing attempts
+			\item Backup important files
+		\end{enumerate}
+	\end{frame}
+	
+	\begin{frame}{Recent Indian Government Initiatives in Cybersecurity}
+		\begin{itemize}
+			\item The Indian Cyber Crime Coordination Centre (I4C) under the Ministry of Home Affairs: multiple platforms for reporting, analytics, forensics.  \\
+			\item The Indian Computer Emergency Response Team (CERT-In): national incident-response agency; issues alerts; monitors cyber incidents.  \\
+			\item The National Critical Information Infrastructure Protection Centre (NCIIPC): protects critical information infrastructure (CII) sectors.  \\
+			\item The National Cyber Crime Reporting Portal (cybercrime.gov.in) \& toll-free helpline “1930”: citizen-friendly reporting of cybercrime, especially financial frauds.  \\
+			\item Legal \& regulatory strengthening: e.g., the Digital Personal Data Protection Act, 2023, enhanced IT Act powers, technical measures. 
+		\end{itemize}
+	\end{frame}
+	
+	
+	\begin{frame}{Impact \& Metrics of Government Efforts}
+		\begin{itemize}
+			\item Cyber-incidents reported to CERT-In increased to over 2,041,360 in 2024 (from ~1.59 million in 2023) — showing both higher threat volumes and better detection/reporting. \\ 
+			\item Over 47.85 lakh (4.785 million) cyber-crime complaints registered via I4C platforms; more than 1.13 lakh FIRs filed. \\
+			\item Multiple technical measures: National Cyber Coordination Centre (NCCC), mock drills (over 100 involving 1,400+ organisations) to improve readiness. 
+		\end{itemize}
+	\end{frame}
+	
+	
+	
+	\begin{frame}{Practical Employee Checklist – Updated}
+		\begin{enumerate}
+			\item Enable Multi-Factor Authentication (MFA) for all accounts and devices. \\
+			\item Use a password manager to generate/store strong unique passphrases. \\
+			\item Keep your system, applications and mobile devices patched \& updated. \\
+			\item Avoid using public Wi-Fi for sensitive tasks; use approved VPNs if remote. \\
+			\item Be alert for phishing: verify sender, hover over links, check attachments. \\
+			\item Do not install unapproved software; follow organisation’s policy on device usage. \\
+			\item Backup critical data regularly (including offline/off-site copies). \\
+			\item On social media: limit sharing of work-oriented or sensitive personal info. \\
+			\item Report any suspicious email, unusual behaviour or data incident promptly via defined channels. \\
+			\item Participate in organisation’s scheduled cyber drills/training; stay aware of latest threats (e.g., AI-driven scams, cloud misconfigurations). \\
+		\end{enumerate}
+	\end{frame}
+	
+	
+	
+	\begin{frame}{Role of Citizen \& Organisations in National Cybersecurity}
+		\begin{itemize}
+			\item As a citizen and/or employee, follow security policies and best-practices; use reporting tools provided (e.g., cybercrime helpline, portal). \\
+			\item Organisations must align with national frameworks (e.g., NCIIPC, CII protection), perform audits, and coordinate with agencies (CERT-In, I4C). \\
+			\item Government provides the ecosystem: reporting portals, legal/regulatory environment, technical alerts, national coordination — but effectiveness depends on individual \& organisational participation. \\
+		\end{itemize}
+	\end{frame}
+	
+	
+	
+	% Slide 32: Resources and Tools
+	\begin{frame}{Resources and Tools}
+		\begin{itemize}
+			\item Official security policies and playbooks (internal links)
+			\item Recommended tools: password managers, authenticators, VPN
+			\item External resources: CERTs, regulatory guidance, law enforcement
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 33: Frequently Asked Questions
+	\begin{frame}{FAQ}
+		\begin{itemize}
+			\item "What if I accidentally clicked a link?" — Disconnect, report
+			\item "How long to keep logs?" — Follow organization retention policy
+			\item "Who handles press/communications?" — Communications team
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 34: Next Steps \& Action Items
+	\begin{frame}{Next Steps}
+		\begin{itemize}
+			\item Complete assigned security trainings
+			\item Enable MFA and adopt password manager
+			\item Review and acknowledge security policies
+			\item Participate in scheduled drills
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 35: Thank You / Contact
+	\begin{frame}{Thank You}
+		\begin{center}
+			For questions or incidents contact:\\[6pt]
+			\textbf{Security Team: hariharanvels@velsinfoway.com}\\[4pt]
+			\textbf{Phone: +91-934520 6354}\\[8pt]
+			Stay safe — and Learn how to handle digital. 
+		\end{center}
+	\end{frame}
+	
+\end{document}
